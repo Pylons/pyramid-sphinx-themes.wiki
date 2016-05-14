@@ -1,0 +1,1 @@
+https://github.com/Pylons/pylons_sphinx_theme/wiki/New-Theme-Requests
